@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عيادة سمايل | Smile Dental Clinic</title>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+      <div class="nav-container">
+        <div class="nav-content">
+          <!-- Logo -->
+          <div class="logo-container">
+            <div class="logo-icon">
+              <i class="fas fa-tooth"></i>
+            </div>
+            <div>
+              <h1 class="logo-text">عيادة سمايل</h1>
+              <p class="logo-subtext">Smile Dental Clinic</p>
+            </div>
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="desktop-menu">
+            <a href="#home" class="nav-link"> الرئيسية </a>
+            <a href="#services" class="nav-link"> خدماتنا </a>
+            <a href="#features" class="nav-link"> مميزاتنا </a>
+            <a href="#before-after" class="nav-link"> قبل وبعد </a>
+            <a href="#testimonials" class="nav-link"> آراء العملاء </a>
+            <a href="#contact" class="nav-link"> اتصل بنا </a>
+          </div>
+
+          <!-- Book Now Button -->
+          <button id="bookNowNav" class="book-btn">احجز موعد</button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobileMenuButton" class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+          <div class="mobile-menu-content">
+            <a href="#home" class="mobile-nav-link">
+              <i class="fas fa-home icon-left"></i>
+              الرئيسية
+            </a>
+            <a href="#services" class="mobile-nav-link"> خدماتنا </a>
+            <a href="#features" class="mobile-nav-link"> مميزاتنا </a>
+            <a href="#before-after" class="mobile-nav-link"> قبل وبعد </a>
+            <a href="#testimonials" class="mobile-nav-link"> آراء العملاء </a>
+            <a href="#contact" class="mobile-nav-link"> اتصل بنا </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <!-- Ministry of Health Badge -->
+          <div class="badge-container">
+            <div class="health-badge">
+              <i class="fas fa-shield-alt badge-icon"></i>
+              <span class="badge-text">مقدمو وزارة الصحة</span>
+            </div>
+          </div>
+
+          <!-- Certified Text -->
+          <div class="certified-text">
+            <div class="certified-line">
+              <div class="line"></div>
+              <p class="certified-label">عبارة معتمدة من وزارة الصحة</p>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="hero-title">
+              ابتسامتك هي
+              <span class="highlight-text">سر ثقتك</span>
+            </h1>
+
+            <!-- Sub Headline -->
+            <p class="hero-subtitle">
+              نقدم لك أفضل خدمات طب الأسنان بأحدث التقنيات العالمية وبأيدي فريق
+              طبي متخصص لضمان ابتسامة صحية ومشرقة
+            </p>
+          </div>
+
+          <!-- Call to Action -->
+          <div class="cta-section">
+            <div class="cta-buttons">
+              <button id="bookNowHero" class="primary-btn">
+                <i class="fas fa-calendar-check icon-left"></i>
+                احجز موعدك الآن
+              </button>
+              <a href="#services" class="secondary-btn">
+                <i class="fas fa-search icon-left"></i>
+                استكشف خدماتنا
+              </a>
+            </div>
+          </div>
+
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fas fa-star star-icon"></i>
+                <h3 class="stat-number">4.9</h3>
+              </div>
+              <p class="stat-label">تقييم</p>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-smile stat-main-icon"></i>
+              <h3 class="stat-number">5000+</h3>
+              <p class="stat-label">مريض سعيد</p>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-award stat-main-icon"></i>
+              <h3 class="stat-number">15+</h3>
+              <p class="stat-label">سنة خبرة</p>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-heart stat-main-icon"></i>
+              <h3 class="stat-number">98%</h3>
+              <p class="stat-label">رضا العملاء</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image-container">
+          <div class="image-wrapper">
+            <img
+              src="images/dr.webp"
+              alt="طبيب أسنان محترف"
+              class="hero-image"
+            />
+            <!-- Overlay for text on image -->
+            <div class="image-overlay">
+              <h3>
+                <i class="fas fa-crown icon-left"></i> أفضل رعاية لصحة أسنانك
+              </h3>
+              <p>
+                <i class="fas fa-check-circle icon-left"></i> بتقنيات عالمية
+                وأطباء معتمدين
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <i class="fas fa-trophy icon-left"></i> لماذا تختار عيادة سمايل؟
+          </h2>
+          <p>نقدم لكم خدمات طب الأسنان بأعلى معايير الجودة والاحترافية</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <h3>أحدث التقنيات</h3>
+            <p>
+              نستخدم أحدث المعدات والتقنيات الطبية العالمية في جميع علاجاتنا
+              لضمان أفضل النتائج
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-virus"></i>
+            </div>
+            <h3>تعقيم 100%</h3>
+            <p>
+              نتبع أعلى معايير النظافة والتعقيم لضمان سلامة المرضى ومنع انتقال
+              العدوى
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-user-md"></i>
+            </div>
+            <h3>فريق متخصص</h3>
+            <p>
+              فريقنا الطبي من أفضل أطباء الأسنان المتخصصين والحاصلين على شهادات
+              عالمية
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <i class="fas fa-concierge-bell icon-left"></i> خدماتنا المتخصصة
+          </h2>
+          <p>نقدم مجموعة واسعة من خدمات طب الأسنان لتلبية جميع احتياجاتكم</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card">
+            <div class="service-image">
+              <i class="fas fa-tooth"></i>
+            </div>
+            <div class="service-content">
+              <h3>زراعة الأسنان</h3>
+              <p>
+                حل دائم ومثالي لاستبدال الأسنان المفقودة باستخدام أحدث تقنيات
+                الزراعة
+              </p>
+              <button class="service-btn">
+                تعرف على المزيد
+                <i class="fas fa-arrow-left icon-left"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card">
+            <div class="service-image">
+              <i class="fas fa-teeth"></i>
+            </div>
+            <div class="service-content">
+              <h3>تقويم الأسنان</h3>
+              <p>
+                علاج مشاكل اصطفاف الأسنان والفكين باستخدام أحدث أنواع التقويم
+                الشفاف والثابت
+              </p>
+              <button class="service-btn">
+                تعرف على المزيد
+                <i class="fas fa-arrow-left icon-left"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <div class="service-image">
+              <i class="fas fa-smile-beam"></i>
+            </div>
+            <div class="service-content">
+              <h3>تبييض الأسنان</h3>
+              <p>
+                احصل على ابتسامة أكثر إشراقًا وبياضًا بأحدث تقنيات التبييض
+                الآمنة والفعالة
+              </p>
+              <button class="service-btn">
+                تعرف على المزيد
+                <i class="fas fa-arrow-left icon-left"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section id="before-after" class="before-after-section">
+      <div class="container">
+        <div class="section-header">
+          <h2><i class="fas fa-exchange-alt icon-left"></i> قبل وبعد</h2>
+          <p>شاهد نتائج علاجاتنا الحقيقية من خلال صور حالات قبل وبعد العلاج</p>
+        </div>
+
+        <div class="comparison-wrapper">
+          <div class="comparison-container">
+            <div class="comparison-image-wrapper">
+              <img
+                src="images/before.webp"
+                class="comparison-img"
+                alt="قبل العلاج"
+              />
+              <div class="comparison-overlay">
+                <span class="before-label">
+                  <i class="fas fa-arrow-left icon-left"></i>
+                  بعد العلاج
+                </span>
+                <span class="after-label">
+                  قبل العلاج
+                  <i class="fas fa-arrow-right icon-right"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="comparison-note">
+            <p>
+              <i class="fas fa-clock icon-left"></i> حالة تقويم أسنان - نتيجة
+              بعد 18 شهرًا من العلاج
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2><i class="fas fa-comment-medical icon-left"></i> آراء عملائنا</h2>
+          <p>ماذا يقول مرضانا عن تجربتهم مع عيادة سمايل</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">
+                <span>م</span>
+              </div>
+              <div class="testimonial-info">
+                <h4>محمد أحمد</h4>
+                <p>زراعة أسنان</p>
+              </div>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "تجربة رائعة من البداية للنهاية. الفريق الطبي محترف جدًا والنتيجة
+              تجاوزت توقعاتي. أشكر عيادة سمايل على الاهتمام والرعاية."
+            </p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">
+                <span>س</span>
+              </div>
+              <div class="testimonial-info">
+                <h4>سارة محمود</h4>
+                <p>تقويم أسنان</p>
+              </div>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "كنت أخاف من زيارة طبيب الأسنان، لكن فريق عيادة سمايل جعل التجربة
+              سهلة ومريحة. النتيجة رائعة وأنا سعيدة جدًا بابتسامتي الجديدة."
+            </p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">
+                <span>ع</span>
+              </div>
+              <div class="testimonial-info">
+                <h4>علي حسن</h4>
+                <p>تبييض أسنان</p>
+              </div>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "خدمة ممتازة ونتيجة رائعة لتبييض الأسنان. الفريق متعاون ويشرح كل
+              خطوة قبل القيام بها. أنصح الجميع بتجربة عيادة سمايل."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="booking-section">
+      <div class="container">
+        <div class="booking-wrapper">
+          <div class="section-header">
+            <h2>
+              <i class="fas fa-calendar-plus icon-left"></i> احجز موعدك دلوقتي
+            </h2>
+            <p>املأ النموذج وسنتصل بك لتأكيد الموعد</p>
+          </div>
+
+          <form id="bookingForm" class="booking-form">
+            <div class="form-group">
+              <label for="patientName">
+                <i class="fas fa-user icon-left"></i>
+                الاسم الكامل *
+              </label>
+              <input
+                type="text"
+                id="patientName"
+                required
+                class="form-input"
+                placeholder="أدخل اسمك الكامل"
+              />
+              <div id="nameError" class="error-message">
+                <i class="fas fa-exclamation-circle icon-left"></i>
+                يرجى إدخال الاسم الكامل
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="patientAge">
+                <i class="fas fa-birthday-cake icon-left"></i>
+                العمر / السن *
+              </label>
+              <input
+                type="number"
+                id="patientAge"
+                required
+                class="form-input"
+                placeholder="أدخل عمرك"
+                min="1"
+                max="120"
+              />
+              <div id="ageError" class="error-message">
+                <i class="fas fa-exclamation-circle icon-left"></i>
+                يرجى إدخال السن او العمر
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="patientPhone">
+                <i class="fas fa-phone icon-left"></i>
+                رقم الهاتف *
+              </label>
+              <input
+                type="tel"
+                id="patientPhone"
+                required
+                class="form-input"
+                placeholder="011XXXXXXXX"
+              />
+              <div id="phoneError" class="error-message">
+                <i class="fas fa-exclamation-circle icon-left"></i>
+                يرجى إدخال رقم هاتف صحيح
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">
+                <i class="fas fa-teeth-open icon-left"></i>
+                الخدمة المطلوبة *
+              </label>
+              <select id="service" required class="form-input">
+                <option value="" selected disabled>اختر الخدمة</option>
+                <option value="زراعة الأسنان">زراعة الأسنان</option>
+                <option value="تقويم الأسنان">تقويم الأسنان</option>
+                <option value="تبييض الأسنان">تبييض الأسنان</option>
+                <option value="حشو وعلاج الجذور">حشو وعلاج الجذور</option>
+                <option value="خلع الأسنان">خلع الأسنان</option>
+                <option value="تنظيف الأسنان">تنظيف الأسنان</option>
+                <option value="فحص واستشارة">فحص واستشارة</option>
+              </select>
+              <div id="serviceError" class="error-message">
+                <i class="fas fa-exclamation-circle icon-left"></i>
+                يرجى اختيار الخدمة المطلوبة
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appointmentDate">
+                <i class="fas fa-calendar-day icon-left"></i>
+                ميعاد الحجز *
+              </label>
+              <input
+                type="date"
+                id="appointmentDate"
+                required
+                class="form-input"
+              />
+              <div id="dateError" class="error-message">
+                <i class="fas fa-exclamation-circle icon-left"></i>
+                يرجى اختيار تاريخ للموعد
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fab fa-whatsapp icon-left"></i>
+              احجز عبر واتساب
+            </button>
+
+            <p class="form-note">
+              <i class="fas fa-info-circle icon-left"></i>
+              بالضغط على الزر سيتم فتح محادثة واتساب مع العيادة تحتوي على
+              بياناتك
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Clinic Info -->
+          <div class="footer-col">
+            <div class="footer-logo">
+              <div class="footer-logo-icon">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <div>
+                <h2>عيادة سمايل</h2>
+                <p>Smile Dental Clinic</p>
+              </div>
+            </div>
+            <p class="footer-description">
+              عيادة سمايل تقدم أفضل خدمات طب الأسنان في مصر بأعلى معايير الجودة
+              والاحترافية، باستخدام أحدث التقنيات العالمية.
+            </p>
+            <div class="social-icons">
+              <a href="#" class="social-icon" title="فيسبوك">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon" title="تويتر">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon" title="انستجرام">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-icon" title="واتساب">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-col">
+            <h3>
+              <i class="fas fa-address-card icon-left"></i> معلومات التواصل
+            </h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt contact-icon"></i>
+                <div>
+                  <p class="contact-label">العنوان</p>
+                  <p>123 شارع التحرير، الدقي، الجيزة، مصر</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone contact-icon"></i>
+                <div>
+                  <p class="contact-label">رقم الهاتف</p>
+                  <p>+201055842654</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope contact-icon"></i>
+                <div>
+                  <p class="contact-label">البريد الإلكتروني</p>
+                  <p>info@smileclinic.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock contact-icon"></i>
+                <div>
+                  <p class="contact-label">ساعات العمل</p>
+                  <p>
+                    الأحد - الخميس: 9 صباحًا - 9 مساءً<br />الجمعة - السبت: 10
+                    صباحًا - 6 مساءً
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="footer-col">
+            <h3>
+              <i class="fas fa-map-marked-alt icon-left"></i> موقع العيادة
+            </h3>
+            <div class="map-placeholder">
+              <div class="map-content">
+                <div class="map-marker">
+                  <i class="fas fa-map-marker-alt marker-icon"></i>
+                </div>
+                <div class="map-text">
+                  <p class="map-title">موقع العيادة في مصر</p>
+                  <p>الجيزة، الدقي</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="copyright">
+          <p>
+            <i class="far fa-copyright icon-left"></i> 2026 عيادة سمايل لطب
+            الأسنان. جميع الحقوق محفوظة.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
